@@ -1,0 +1,16 @@
+# Apache POI / XMLBeans: schema types are resolved by class name at runtime.
+-keep class org.apache.poi.** { *; }
+-keep class org.apache.xmlbeans.** { *; }
+-keep class org.openxmlformats.schemas.** { *; }
+-keep class com.microsoft.schemas.** { *; }
+-keep class org.etsi.uri.** { *; }
+-keep class org.w3.x2000.** { *; }
+-keep class com.tom_roush.** { *; }
+-keep class net.sf.sevenzipjbinding.** { *; }
+-dontwarn java.awt.**
+-dontwarn javax.imageio.**
+-dontwarn org.osgi.**
+-dontwarn org.apache.logging.log4j.**
+-dontwarn com.github.luben.zstd.**
+-dontwarn org.brotli.dec.**
+-dontwarn com.google.errorprone.annotations.**
